@@ -5,6 +5,9 @@
 [submodule "peptools"]
 	path = peptools
 	url = https://github.com/tbep-tech/peptools
+[submodule "seagrade"]
+	path = seagrade
+	url = https://github.com/tbep-tech/seagrade
 [submodule "slrcsap"]
 	path = slrcsap
 	url = https://github.com/tbep-tech/slrcsap
